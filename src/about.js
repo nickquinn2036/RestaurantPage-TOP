@@ -9,7 +9,7 @@ export default function loadAbout(){
     const info = document.createElement("p");
     info.textContent = "Founded by the Iron Fist Chef herself, Jam Kuradoberi—funded by hard-won bounty money and an unbreakable dream to run the finest Chinese restaurant.";
 
-    const contact = document.createElement("P");
+    const contact = document.createElement("p");
     contact.textContent = "Location: Main Street | Hours: Mon-Sun, 11am - 10pm";
 
     aboutDiv.appendChild(headline);

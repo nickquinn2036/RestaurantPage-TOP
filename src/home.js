@@ -8,7 +8,7 @@ export default function loadHome(){
     headline.textContent = "Welcome to Kuradoberi's Restaurant";
 
     const description = document.createElement("p");
-    description.textContent = "Authentic chinese cuisine delivered by the one and only Jam Kuradoberi, chef, martial artist and entrepeneur."
+    description.textContent = "Authentic Chinese cuisine delivered by the one and only Jam Kuradoberi, chef, martial artist and entrepreneur."
 
     homeDiv.appendChild(headline);
     homeDiv.appendChild(description);

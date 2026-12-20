@@ -12,7 +12,7 @@ export default function loadMenu(){
     dish2.textContent = "Dim Sum Platter - $12";
 
     const dish3 = document.createElement("p");
-    dish3.textContent = "Special Fried Rice - $10"
+    dish3.textContent = "Special Fried Rice - $10";
 
     menuDiv.appendChild(headline);
     menuDiv.appendChild(dish1);
